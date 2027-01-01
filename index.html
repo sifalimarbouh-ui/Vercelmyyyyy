@@ -24,6 +24,28 @@
 @media(max-width:980px){.menu-grid{grid-template-columns:1fr;gap:20px;max-width:560px}.hero-copy h1{font-size:64px}.hero-copy .lead,.ticker-row,.intel-strip{display:none}.arabic-title{font-size:26px;margin-bottom:4px}.hero-copy{margin-top:10px}.menu-screen{align-items:flex-start;padding-top:66px;background:rgba(4,11,18,.68)}}
 @media(max-width:600px){.topbar{padding:max(8px,env(safe-area-inset-top)) 12px}.brand-mini small{display:none}.brand-mark{width:32px;height:32px}.icon-btn{width:44px;height:44px}.menu-screen{padding:58px 12px 20px}.hero-copy h1{font-size:48px;margin:10px 0 2px;letter-spacing:-3px}.arabic-title{font-size:22px}.eyebrow{font-size:10px}.command-deck{padding:0 14px 16px}.deck-tabs{margin:0 -14px 12px;padding:0 10px}.tab{flex:1;padding:12px 6px}.jet-cards{gap:5px}.jet-card{padding:8px 3px;min-height:68px}.jet-card b{font-size:12px}.jet-card small{font-size:9px}.stat-bars{gap:6px 10px}.quick-controls{display:none}.help-grid{grid-template-columns:1fr}.modal-card{padding:22px 16px}.result-stats{grid-template-columns:1fr 1fr}.result-card h2{font-size:32px}.result-actions{grid-template-columns:1fr}.hud-top-center{top:max(8px,env(safe-area-inset-top))}.score-team{padding:5px 9px;gap:6px}.score-team span{display:none}.score-team b{font-size:19px}.match-clock{padding:4px 10px}.heading-tape{top:51px;width:44vw}.squad-list,.kill-feed,.hud-right-buttons,.telemetry{display:none}.bottom-left{left:8px;bottom:max(8px,env(safe-area-inset-bottom))}#radarCanvas{width:96px;height:96px}.radar-caption{font-size:8px}.bottom-center{bottom:max(8px,env(safe-area-inset-bottom));width:54vw}.hp-row{font-size:9px;margin-bottom:4px}.weapon-chip{display:none}.touch-controls.visible~.bottom-center{}.respawn-banner{width:calc(100% - 28px);padding:14px;justify-content:space-between;gap:10px}.respawn-banner b{font-size:19px}.center-msg{font-size:18px}.reticle{width:32px;height:32px}.lock-box{width:84px;height:84px}}
 @media(max-height:620px) and (orientation:landscape){.menu-screen{padding-top:52px;padding-bottom:8px}.menu-grid{grid-template-columns:1fr 1.15fr;max-width:1050px;gap:24px}.hero-copy h1{font-size:48px;margin:10px 0}.arabic-title{font-size:23px}.lead,.ticker-row,.intel-strip{display:none!important}.command-deck{max-height:calc(100dvh - 62px);overflow:auto;touch-action:pan-y}.deck-tabs{margin-bottom:8px}.tab{padding:9px 12px;min-height:40px}.jet-card{min-height:56px;padding:5px}.jet-card svg{display:none}.jet-detail{padding:8px 0 4px}.stat-bars{margin:6px 0}.cta-main{min-height:46px}.joy-base{width:104px;height:104px;bottom:94px!important;left:18px!important}.joy-knob{width:44px;height:44px;left:29px;top:29px}.throttle-touch{bottom:96px!important;left:132px!important}.throttle-touch input{height:84px}.touch-actions{right:12px!important;bottom:12px!important;transform:scale(.88);transform-origin:bottom right}.bottom-left{display:none}.bottom-center{bottom:10px;width:36vw;left:50%}.weapon-chip{padding:4px 7px;min-height:44px}.telemetry{transform:scale(.8);top:44%}.left-tele{left:4px}.right-tele{right:4px}.hud-right-buttons,.weapon-row,.telemetry,.squad-list{display:none}}
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+/* ==== COOKIE CONSENT ==== */
+.cookie-banner{position:fixed;z-index:35;bottom:max(16px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:min(820px,calc(100% - 24px));display:grid;grid-template-columns:auto 1fr auto;gap:16px;align-items:center;padding:16px 18px;background:linear-gradient(145deg,rgba(13,29,41,.97),rgba(6,17,26,.98));border:1px solid rgba(88,230,245,.35);box-shadow:0 18px 60px #000;touch-action:pan-y;animation:cookieIn .32s cubic-bezier(.2,.8,.2,1)}
+@keyframes cookieIn{from{opacity:0;transform:translate(-50%,18px)}to{opacity:1;transform:translate(-50%,0)}}
+.cookie-icon{display:grid;place-items:center;width:46px;height:46px;border:1px solid rgba(255,179,59,.5);background:rgba(255,179,59,.1);transform:skew(-8deg)}
+.cookie-icon svg{width:26px;height:26px;fill:none;stroke:var(--amber);stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round;transform:skew(8deg)}
+.cookie-copy{min-width:0;text-align:right}
+.cookie-copy b{display:block;font-size:15px;margin-bottom:4px}
+.cookie-copy p{margin:0;font-size:13px;line-height:1.7;color:var(--muted)}
+.cookie-link{background:none;padding:4px 0;margin-top:4px;font-size:12px;font-weight:700;color:var(--cyan);text-decoration:underline;text-underline-offset:3px}
+.cookie-actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.cookie-btn{min-height:46px;padding:10px 18px;font-weight:900;font-size:14px;white-space:nowrap;clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px);transition:filter .15s,transform .15s}
+.cookie-btn.primary{background:linear-gradient(90deg,#f49d24,#ffc65c);color:#161007}
+.cookie-btn.ghost{background:rgba(145,194,208,.08);border:1px solid var(--line);color:var(--text)}
+.cookie-btn:hover{filter:brightness(1.12);transform:translateY(-1px)}
+#cookieModal{z-index:45}
+.cookie-card{width:min(580px,100%);direction:rtl}
+.cookie-always{font-size:12px;font-weight:800;color:var(--green);white-space:nowrap}
+.cookie-modal-actions{margin-top:20px}
+@media(max-width:720px){.cookie-banner{grid-template-columns:1fr;gap:12px;padding:14px}.cookie-icon{display:none}.cookie-actions{justify-content:stretch}.cookie-btn{flex:1}}
+body.cookie-open .menu-screen{padding-bottom:190px}
+@media(max-width:720px){body.cookie-open .menu-screen{padding-bottom:260px}}
 </style>
 </head>
 <body>
@@ -109,7 +131,7 @@
         <div class="setting-item"><div><b>عكس المحور الرأسي</b><small>توجيه الطيران الكلاسيكي</small></div><input id="invertToggle" type="checkbox" class="switch"></div>
         <div class="setting-item"><div><b>أزرار لمس على الشاشة</b><small>تظهر تلقائيًا على الجوال</small></div><select id="touchSel"><option value="auto">تلقائي</option><option value="on">تشغيل دائم</option><option value="off">إيقاف</option></select></div>
         <div class="setting-item"><div><b>مستوى الصوت</b><small>المحرك، الرادار والأسلحة</small></div><input id="volRange" type="range" min="0" max="1" step="0.05" value="0.65"></div>
-        <div class="career-box"><div><span>أفضل نتيجة</span><b id="bestScore">0</b></div><div><span>إجمالي الإسقاطات</span><b id="totalKills">0</b></div><button id="resetSaveBtn" class="text-btn">إعادة ضبط السجل</button><button id="downloadHtmlBtn" class="btn-ghost" style="grid-column:1/-1">تنزيل اللعبة كملف HTML واحد</button></div>
+        <div class="career-box"><div><span>أفضل نتيجة</span><b id="bestScore">0</b></div><div><span>إجمالي الإسقاطات</span><b id="totalKills">0</b></div><button id="resetSaveBtn" class="text-btn">إعادة ضبط السجل</button><button id="downloadHtmlBtn" class="btn-ghost" style="grid-column:1/-1">تنزيل اللعبة كملف HTML واحد</button><button id="cookiePrefsBtn" class="text-btn" type="button">إعدادات ملفات تعريف الارتباط</button></div>
       </div>
     </div>
   </div>
@@ -226,8 +248,208 @@
   </div>
 </section>
 
+<!-- COOKIE CONSENT -->
+<section id="cookieBanner" class="cookie-banner hidden" role="region" aria-label="إشعار ملفات تعريف الارتباط" aria-describedby="cookieBannerText">
+  <span class="cookie-icon" aria-hidden="true">
+    <svg viewBox="0 0 24 24"><path d="M20.8 13.2a5.2 5.2 0 0 1-6.9-7 8.6 8.6 0 1 0 6.9 7Z"/><circle cx="8.6" cy="9.6" r=".9"/><circle cx="8" cy="15" r=".9"/><circle cx="13.4" cy="15.8" r=".9"/><circle cx="14.6" cy="10.6" r=".9"/></svg>
+  </span>
+  <div class="cookie-copy">
+    <b>ملفات تعريف الارتباط (الكوكيز)</b>
+    <p id="cookieBannerText">نستخدم الكوكيز والذاكرة المحلية على جهازك لحفظ اختيارك وإعدادات اللعب وتقدّمك فقط. لا نرسل أي بيانات إلى خوادم.</p>
+    <button id="cookieDetailsBtn" class="cookie-link" type="button">عرض التفاصيل</button>
+  </div>
+  <div class="cookie-actions">
+    <button id="cookieRejectBtn" class="cookie-btn ghost" type="button">الضروري فقط</button>
+    <button id="cookieAcceptBtn" class="cookie-btn primary" type="button">أوافق على الكل</button>
+  </div>
+</section>
+
+<section id="cookieModal" class="modal-wrap hidden" role="dialog" aria-modal="true" aria-labelledby="cookieModalTitle">
+  <div class="modal-card cookie-card">
+    <button id="closeCookieModalBtn" class="modal-close" type="button" aria-label="إغلاق">×</button>
+    <div class="eyebrow"><span class="live-dot"></span> مركز الخصوصية</div>
+    <h2 id="cookieModalTitle">تفضيلات الكوكيز</h2>
+    <div class="setting-item">
+      <div><b>ضرورية</b><small>ملف يحفظ قرارك هنا، وبيانات الجلسة اللازمة لعمل اللعبة.</small></div>
+      <span class="cookie-always">مفعّلة دائمًا</span>
+    </div>
+    <div class="setting-item">
+      <div><b>حفظ إعدادات اللعب</b><small>المقاتلة المختارة، الصعوبة، الصوت وأفضل نتيجة — تُخزَّن محليًا في متصفحك فقط.</small></div>
+      <input id="cookiePrefToggle" class="switch" type="checkbox" aria-label="حفظ إعدادات اللعب">
+    </div>
+    <div class="cookie-modal-actions">
+      <button id="cookieSaveBtn" class="cta-main" type="button"><span>حفظ الاختيارات</span></button>
+    </div>
+  </div>
+</section>
+
 <div id="toast" class="toast"></div>
 <div id="loadingScreen" class="loading-screen"><div class="loader-logo">SKYFURY</div><div class="loader-bar"><i></i></div><span>جاري تجهيز الأجواء والمقاتلات…</span></div>
+<script>
+(() => {
+  const COOKIE_NAME = "skyfury_consent";
+  const PROFILE_KEY = "skyfury_profile_v1";
+  const COOKIE_MAX_AGE = 60 * 60 * 24 * 180;
+
+  const state = { decided: false, preferences: false };
+  const listeners = new Set();
+  const memory = new Map();
+  let native = null;
+
+  try {
+    const proto = Storage.prototype;
+    native = { getItem: proto.getItem, setItem: proto.setItem, removeItem: proto.removeItem };
+    const isGuarded = (target, key) => {
+      if (state.preferences || key !== PROFILE_KEY) return false;
+      try { return target === window.localStorage; } catch (error) { return false; }
+    };
+    proto.getItem = function (key) {
+      if (isGuarded(this, key)) return memory.has(key) ? memory.get(key) : null;
+      return native.getItem.call(this, key);
+    };
+    proto.setItem = function (key, value) {
+      if (isGuarded(this, key)) { memory.set(key, String(value)); return; }
+      return native.setItem.call(this, key, value);
+    };
+    proto.removeItem = function (key) {
+      if (isGuarded(this, key)) { memory.delete(key); return; }
+      return native.removeItem.call(this, key);
+    };
+  } catch (error) {}
+
+  const readConsent = () => {
+    try {
+      const match = document.cookie.match(new RegExp("(?:^|; )" + COOKIE_NAME + "=([^;]*)"));
+      if (!match) return null;
+      const saved = JSON.parse(decodeURIComponent(match[1]));
+      return saved && typeof saved.preferences === "boolean" ? saved : null;
+    } catch (error) { return null; }
+  };
+
+  const writeConsent = () => {
+    try {
+      const payload = encodeURIComponent(JSON.stringify({ v: 1, preferences: state.preferences, at: Date.now() }));
+      const secure = location.protocol === "https:" ? "; Secure" : "";
+      document.cookie = COOKIE_NAME + "=" + payload + "; Max-Age=" + COOKIE_MAX_AGE + "; Path=/; SameSite=Lax" + secure;
+    } catch (error) {}
+  };
+
+  const flushMemoryToStorage = () => {
+    if (!native || !memory.has(PROFILE_KEY)) return;
+    try {
+      native.setItem.call(window.localStorage, PROFILE_KEY, memory.get(PROFILE_KEY));
+      memory.delete(PROFILE_KEY);
+    } catch (error) {}
+  };
+
+  const dropStoredProfile = () => {
+    if (!native) return;
+    try {
+      const stored = native.getItem.call(window.localStorage, PROFILE_KEY);
+      if (stored === null) return;
+      memory.set(PROFILE_KEY, stored);
+      native.removeItem.call(window.localStorage, PROFILE_KEY);
+    } catch (error) {}
+  };
+
+  const savedConsent = readConsent();
+  if (savedConsent) {
+    state.decided = true;
+    state.preferences = savedConsent.preferences;
+  }
+
+  const banner = document.getElementById("cookieBanner");
+  const dialog = document.getElementById("cookieModal");
+  const prefToggle = document.getElementById("cookiePrefToggle");
+  let lastFocus = null;
+
+  const showBanner = () => {
+    if (!banner) return;
+    banner.classList.remove("hidden");
+    document.body.classList.add("cookie-open");
+  };
+  const hideBanner = () => {
+    if (!banner) return;
+    banner.classList.add("hidden");
+    document.body.classList.remove("cookie-open");
+  };
+
+  const openPreferences = () => {
+    if (!dialog) return;
+    lastFocus = document.activeElement;
+    if (prefToggle) prefToggle.checked = state.preferences;
+    dialog.classList.remove("hidden");
+    const focusTarget = dialog.querySelector("button, input");
+    if (focusTarget) focusTarget.focus();
+  };
+
+  const closePreferences = () => {
+    if (!dialog || dialog.classList.contains("hidden")) return;
+    dialog.classList.add("hidden");
+    if (lastFocus && typeof lastFocus.focus === "function") lastFocus.focus();
+  };
+
+  const applyChoice = (preferences) => {
+    const had = state.preferences;
+    state.decided = true;
+    state.preferences = preferences;
+    if (preferences && !had) flushMemoryToStorage();
+    if (!preferences && had) dropStoredProfile();
+    writeConsent();
+    hideBanner();
+    closePreferences();
+    listeners.forEach((fn) => { try { fn({ preferences: state.preferences }); } catch (error) {} });
+  };
+
+  window.SkyConsent = {
+    has: (category) => category === "essential" ? true : category === "preferences" ? state.preferences : false,
+    open: openPreferences,
+    onChange: (fn) => { listeners.add(fn); return () => listeners.delete(fn); }
+  };
+
+  const bind = (id, handler) => {
+    const el = document.getElementById(id);
+    if (el) el.addEventListener("click", handler);
+  };
+
+  bind("cookieAcceptBtn", () => applyChoice(true));
+  bind("cookieRejectBtn", () => applyChoice(false));
+  bind("cookieDetailsBtn", openPreferences);
+  bind("cookiePrefsBtn", openPreferences);
+  bind("cookieSaveBtn", () => applyChoice(!!(prefToggle && prefToggle.checked)));
+  bind("closeCookieModalBtn", closePreferences);
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && dialog && !dialog.classList.contains("hidden")) {
+      event.stopPropagation();
+      closePreferences();
+    }
+  }, true);
+
+  if (dialog) {
+    dialog.addEventListener("click", (event) => { if (event.target === dialog) closePreferences(); });
+  }
+
+  const menu = document.getElementById("menu");
+  if (menu && typeof MutationObserver === "function") {
+    new MutationObserver(() => {
+      if (menu.classList.contains("hidden")) hideBanner();
+      else if (!state.decided) showBanner();
+    }).observe(menu, { attributes: true, attributeFilter: ["class"] });
+  }
+
+  const reveal = () => { if (banner && !state.decided) showBanner(); };
+  if (document.getElementById("loadingScreen")) {
+    const watchdog = setInterval(() => {
+      if (document.getElementById("loadingScreen")) return;
+      clearInterval(watchdog);
+      reveal();
+    }, 250);
+  } else {
+    reveal();
+  }
+})();
+</script>
 <script>(()=>{var sd=Object.create;var So=Object.defineProperty;var rd=Object.getOwnPropertyDescriptor;var od=Object.getOwnPropertyNames;var ad=Object.getPrototypeOf,cd=Object.prototype.hasOwnProperty;var ld=i=>{throw TypeError(i)};var Ct=(i,e)=>()=>(i&&(e=i(i=0)),e);var Hl=(i,e)=>()=>(e||i((e={exports:{}}).exports,e),e.exports),Ws=(i,e)=>{for(var t in e)So(i,t,{get:e[t],enumerable:!0})},hd=(i,e,t,n)=>{if(e&&typeof e=="object"||typeof e=="function")for(let s of od(e))!cd.call(i,s)&&s!==t&&So(i,s,{get:()=>e[s],enumerable:!(n=rd(e,s))||n.enumerable});return i};var Gl=(i,e,t)=>(t=i!=null?sd(ad(i)):{},hd(e||!i||!i.__esModule?So(t,"default",{value:i,enumerable:!0}):t,i));var hs=(i,e,t)=>e.has(i)?ld("Cannot add the same private member more than once"):e instanceof WeakSet?e.add(i):e.set(i,t);function ws(){let i=Math.random()*4294967295|0,e=Math.random()*4294967295|0,t=Math.random()*4294967295|0,n=Math.random()*4294967295|0;return(Rt[i&255]+Rt[i>>8&255]+Rt[i>>16&255]+Rt[i>>24&255]+"-"+Rt[e&255]+Rt[e>>8&255]+"-"+Rt[e>>16&15|64]+Rt[e>>24&255]+"-"+Rt[t&63|128]+Rt[t>>8&255]+"-"+Rt[t>>16&255]+Rt[t>>24&255]+Rt[n&255]+Rt[n>>8&255]+Rt[n>>16&255]+Rt[n>>24&255]).toLowerCase()}function Nt(i,e,t){return Math.max(e,Math.min(t,i))}function Zd(i,e){return(i%e+e)%e}function wo(i,e,t){return(1-t)*i+t*e}function us(i,e){switch(e.constructor){case Float32Array:return i;case Uint32Array:return i/4294967295;case Uint16Array:return i/65535;case Uint8Array:return i/255;case Int32Array:return Math.max(i/2147483647,-1);case Int16Array:return Math.max(i/32767,-1);case Int8Array:return Math.max(i/127,-1);default:throw new Error("Invalid component type.")}}function Bt(i,e){switch(e.constructor){case Float32Array:return i;case Uint32Array:return Math.round(i*4294967295);case Uint16Array:return Math.round(i*65535);case Uint8Array:return Math.round(i*255);case Int32Array:return Math.round(i*2147483647);case Int16Array:return Math.round(i*32767);case Int8Array:return Math.round(i*127);default:throw new Error("Invalid component type.")}}function du(i){for(let e=i.length-1;e>=0;--e)if(i[e]>=65535)return!0;return!1}function br(i){return document.createElementNS("http://www.w3.org/1999/xhtml",i)}function jd(){let i=br("canvas");return i.style.display="block",i}function xs(i){i in Ql||(Ql[i]=!0,console.warn(i))}function Kd(i,e,t){return new Promise(function(n,s){function r(){switch(i.clientWaitSync(e,i.SYNC_FLUSH_COMMANDS_BIT,0)){case i.WAIT_FAILED:s();break;case i.TIMEOUT_EXPIRED:setTimeout(r,t);break;default:n()}}setTimeout(r,t)})}function Qd(i){let e=i.elements;e[2]=.5*e[2]+.5*e[3],e[6]=.5*e[6]+.5*e[7],e[10]=.5*e[10]+.5*e[11],e[14]=.5*e[14]+.5*e[15]}function ef(i){let e=i.elements;e[11]===-1?(e[10]=-e[10]-1,e[14]=-e[14]):(e[10]=-e[10],e[14]=-e[14]+1)}function Dn(i){return i<.04045?i*.0773993808:Math.pow(i*.9478672986+.0521327014,2.4)}function qi(i){return i<.0031308?i*12.92:1.055*Math.pow(i,.41666)-.055}function Co(i){return typeof HTMLImageElement<"u"&&i instanceof HTMLImageElement||typeof HTMLCanvasElement<"u"&&i instanceof HTMLCanvasElement||typeof ImageBitmap<"u"&&i instanceof ImageBitmap?Ha.getDataURL(i):i.data?{data:Array.from(i.data),width:i.width,height:i.height,type:i.data.constructor.name}:(console.warn("THREE.Texture: Unable to serialize Texture."),{})}function Po(i,e,t,n,s){for(let r=0,o=i.length-3;r<=o;r+=3){si.fromArray(i,r);let a=s.x*Math.abs(si.x)+s.y*Math.abs(si.y)+s.z*Math.abs(si.z),c=e.dot(si),l=t.dot(si),h=n.dot(si);if(Math.max(-Math.max(c,l,h),Math.min(c,l,h))>a)return!1}return!0}function Go(i,e,t){return t<0&&(t+=1),t>1&&(t-=1),t<1/6?i+(e-i)*6*t:t<1/2?e:t<2/3?i+(e-i)*6*(2/3-t):i}function ff(i,e,t,n,s,r,o,a){let c;if(e.side===Lt?c=n.intersectTriangle(o,r,s,!0,a):c=n.intersectTriangle(s,r,o,e.side===Zn,a),c===null)return null;or.copy(a),or.applyMatrix4(i.matrixWorld);let l=t.ray.origin.distanceTo(or);return l<t.near||l>t.far?null:{distance:l,point:or.clone(),object:i}}function ar(i,e,t,n,s,r,o,a,c,l){i.getVertexPosition(a,nr),i.getVertexPosition(c,ir),i.getVertexPosition(l,sr);let h=ff(i,e,t,n,nr,ir,sr,gh);if(h){let u=new R;ui.getBarycoord(gh,nr,ir,sr,u),s&&(h.uv=ui.getInterpolatedAttribute(s,a,c,l,u,new Be)),r&&(h.uv1=ui.getInterpolatedAttribute(r,a,c,l,u,new Be)),o&&(h.normal=ui.getInterpolatedAttribute(o,a,c,l,u,new R),h.normal.dot(n.direction)>0&&h.normal.multiplyScalar(-1));let d={a,b:c,c:l,normal:new R,materialIndex:0};ui.getNormal(nr,ir,sr,d.normal),h.face=d,h.barycoord=u}return h}function Qi(i){let e={};for(let t in i){e[t]={};for(let n in i[t]){let s=i[t][n];s&&(s.isColor||s.isMatrix3||s.isMatrix4||s.isVector2||s.isVector3||s.isVector4||s.isTexture||s.isQuaternion)?s.isRenderTargetTexture?(console.warn("UniformsUtils: Textures of render targets cannot be cloned via cloneUniforms() or mergeUniforms()."),e[t][n]=null):e[t][n]=s.clone():Array.isArray(s)?e[t][n]=s.slice():e[t][n]=s}}return e}function Ut(i){let e={};for(let t=0;t<i.length;t++){let n=Qi(i[t]);for(let s in n)e[s]=n[s]}return e}function pf(i){let e=[];for(let t=0;t<i.length;t++)e.push(i[t].clone());return e}function pu(i){let e=i.getRenderTarget();return e===null?i.outputColorSpace:e.isXRRenderTarget===!0?e.texture.colorSpace:qe.workingColorSpace}function mu(){let i=null,e=!1,t=null,n=null;function s(r,o){t(r,o),n=i.requestAnimationFrame(s)}return{start:function(){e!==!0&&t!==null&&(n=i.requestAnimationFrame(s),e=!0)},stop:function(){i.cancelAnimationFrame(n),e=!1},setAnimationLoop:function(r){t=r},setContext:function(r){i=r}}}function vf(i){let e=new WeakMap;function t(a,c){let l=a.array,h=a.usage,u=l.byteLength,d=i.createBuffer();i.bindBuffer(c,d),i.bufferData(c,l,h),a.onUploadCallback();let p;if(l instanceof Float32Array)p=i.FLOAT;else if(l instanceof Uint16Array)a.isFloat16BufferAttribute?p=i.HALF_FLOAT:p=i.UNSIGNED_SHORT;else if(l instanceof Int16Array)p=i.SHORT;else if(l instanceof Uint32Array)p=i.UNSIGNED_INT;else if(l instanceof Int32Array)p=i.INT;else if(l instanceof Int8Array)p=i.BYTE;else if(l instanceof Uint8Array)p=i.UNSIGNED_BYTE;else if(l instanceof Uint8ClampedArray)p=i.UNSIGNED_BYTE;else throw new Error("THREE.WebGLAttributes: Unsupported buffer data format: "+l);return{buffer:d,type:p,bytesPerElement:l.BYTES_PER_ELEMENT,version:a.version,size:u}}function n(a,c,l){let h=c.array,u=c.updateRanges;if(i.bindBuffer(l,a),u.length===0)i.bufferSubData(l,0,h);else{u.sort((p,g)=>p.start-g.start);let d=0;for(let p=1;p<u.length;p++){let g=u[d],_=u[p];_.start<=g.start+g.count+1?g.count=Math.max(g.count,_.start+_.count-g.start):(++d,u[d]=_)}u.length=d+1;for(let p=0,g=u.length;p<g;p++){let _=u[p];i.bufferSubData(l,_.start*h.BYTES_PER_ELEMENT,h,_.start,_.count)}c.clearUpdateRanges()}c.onUploadCallback()}function s(a){return a.isInterleavedBufferAttribute&&(a=a.data),e.get(a)}function r(a){a.isInterleavedBufferAttribute&&(a=a.data);let c=e.get(a);c&&(i.deleteBuffer(c.buffer),e.delete(a))}function o(a,c){if(a.isInterleavedBufferAttribute&&(a=a.data),a.isGLBufferAttribute){let h=e.get(a);(!h||h.version<a.version)&&e.set(a,{buffer:a.buffer,type:a.type,bytesPerElement:a.elementSize,version:a.version});return}let l=e.get(a);if(l===void 0)e.set(a,t(a,c));else if(l.version<a.version){if(l.size!==a.array.byteLength)throw new Error("THREE.WebGLAttributes: The size of the buffer attribute's array buffer does not match the original size. Resizing buffer attributes is not supported.");n(l.buffer,a,c),l.version=a.version}}return{get:s,remove:r,update:o}}function tg(i,e,t,n,s,r,o){let a=new Re(0),c=r===!0?0:1,l,h,u=null,d=0,p=null;function g(b){let E=b.isScene===!0?b.background:null;return E&&E.isTexture&&(E=(b.backgroundBlurriness>0?t:e).get(E)),E}function _(b){let E=!1,v=g(b);v===null?f(a,c):v&&v.isColor&&(f(v,1),E=!0);let U=i.xr.getEnvironmentBlendMode();U==="additive"?n.buffers.color.setClear(0,0,0,1,o):U==="alpha-blend"&&n.buffers.color.setClear(0,0,0,0,o),(i.autoClear||E)&&(n.buffers.depth.setTest(!0),n.buffers.depth.setMask(!0),n.buffers.color.setMask(!0),i.clear(i.autoClearColor,i.autoClearDepth,i.autoClearStencil))}function m(b,E){let v=g(E);v&&(v.isCubeTexture||v.mapping===Zr)?(h===void 0&&(h=new ht(new St(1,1,1),new Ht({name:"BackgroundCubeMaterial",uniforms:Qi(pn.backgroundCube.uniforms),vertexShader:pn.backgroundCube.vertexShader,fragmentShader:pn.backgroundCube.fragmentShader,side:Lt,depthTest:!1,depthWrite:!1,fog:!1})),h.geometry.deleteAttribute("normal"),h.geometry.deleteAttribute("uv"),h.onBeforeRender=function(U,w,A){this.matrixWorld.copyPosition(A.matrixWorld)},Object.defineProperty(h.material,"envMap",{get:function(){return this.uniforms.envMap.value}}),s.update(h)),ai.copy(E.backgroundRotation),ai.x*=-1,ai.y*=-1,ai.z*=-1,v.isCubeTexture&&v.isRenderTargetTexture===!1&&(ai.y*=-1,ai.z*=-1),h.material.uniforms.envMap.value=v,h.material.uniforms.flipEnvMap.value=v.isCubeTexture&&v.isRenderTargetTexture===!1?-1:1,h.material.uniforms.backgroundBlurriness.value=E.backgroundBlurriness,h.material.uniforms.backgroundIntensity.value=E.backgroundIntensity,h.material.uniforms.backgroundRotation.value.setFromMatrix4(eg.makeRotationFromEuler(ai)),h.material.toneMapped=qe.getTransfer(v.colorSpace)!==nt,(u!==v||d!==v.version||p!==i.toneMapping)&&(h.material.needsUpdate=!0,u=v,d=v.version,p=i.toneMapping),h.layers.enableAll(),b.unshift(h,h.geometry,h.material,0,0,null)):v&&v.isTexture&&(l===void 0&&(l=new ht(new _i(2,2),new Ht({name:"BackgroundMaterial",uniforms:Qi(pn.background.uniforms),vertexShader:pn.background.vertexShader,fragmentShader:pn.background.fragmentShader,side:Zn,depthTest:!1,depthWrite:!1,fog:!1})),l.geometry.deleteAttribute("normal"),Object.defineProperty(l.material,"map",{get:function(){return this.uniforms.t2D.value}}),s.update(l)),l.material.uniforms.t2D.value=v,l.material.uniforms.backgroundIntensity.value=E.backgroundIntensity,l.material.toneMapped=qe.getTransfer(v.colorSpace)!==nt,v.matrixAutoUpdate===!0&&v.updateMatrix(),l.material.uniforms.uvTransform.value.copy(v.matrix),(u!==v||d!==v.version||p!==i.toneMapping)&&(l.material.needsUpdate=!0,u=v,d=v.version,p=i.toneMapping),l.layers.enableAll(),b.unshift(l,l.geometry,l.material,0,0,null))}function f(b,E){b.getRGB(lr,pu(i)),n.buffers.color.setClear(lr.r,lr.g,lr.b,E,o)}return{getClearColor:function(){return a},setClearColor:function(b,E=1){a.set(b),c=E,f(a,c)},getClearAlpha:function(){return c},setClearAlpha:function(b){c=b,f(a,c)},render:_,addToRenderList:m}}function ng(i,e){let t=i.getParameter(i.MAX_VERTEX_ATTRIBS),n={},s=d(null),r=s,o=!1;function a(x,C,V,F,W){let j=!1,k=u(F,V,C);r!==k&&(r=k,l(r.object)),j=p(x,F,V,W),j&&g(x,F,V,W),W!==null&&e.update(W,i.ELEMENT_ARRAY_BUFFER),(j||o)&&(o=!1,v(x,C,V,F),W!==null&&i.bindBuffer(i.ELEMENT_ARRAY_BUFFER,e.get(W).buffer))}function c(){return i.createVertexArray()}function l(x){return i.bindVertexArray(x)}function h(x){return i.deleteVertexArray(x)}function u(x,C,V){let F=V.wireframe===!0,W=n[x.id];W===void 0&&(W={},n[x.id]=W);let j=W[C.id];j===void 0&&(j={},W[C.id]=j);let k=j[F];return k===void 0&&(k=d(c()),j[F]=k),k}function d(x){let C=[],V=[],F=[];for(let W=0;W<t;W++)C[W]=0,V[W]=0,F[W]=0;return{geometry:null,program:null,wireframe:!1,newAttributes:C,enabledAttributes:V,attributeDivisors:F,object:x,attributes:{},index:null}}function p(x,C,V,F){let W=r.attributes,j=C.attributes,k=0,K=V.getAttributes();for(let H in K)if(K[H].location>=0){let ae=W[H],be=j[H];if(be===void 0&&(H==="instanceMatrix"&&x.instanceMatrix&&(be=x.instanceMatrix),H==="instanceColor"&&x.instanceColor&&(be=x.instanceColor)),ae===void 0||ae.attribute!==be||be&&ae.data!==be.data)return!0;k++}return r.attributesNum!==k||r.index!==F}function g(x,C,V,F){let W={},j=C.attributes,k=0,K=V.getAttributes();for(let H in K)if(K[H].location>=0){let ae=j[H];ae===void 0&&(H==="instanceMatrix"&&x.instanceMatrix&&(ae=x.instanceMatrix),H==="instanceColor"&&x.instanceColor&&(ae=x.instanceColor));let be={};be.attribute=ae,ae&&ae.data&&(be.data=ae.data),W[H]=be,k++}r.attributes=W,r.attributesNum=k,r.index=F}function _(){let x=r.newAttributes;for(let C=0,V=x.length;C<V;C++)x[C]=0}function m(x){f(x,0)}function f(x,C){let V=r.newAttributes,F=r.enabledAttributes,W=r.attributeDivisors;V[x]=1,F[x]===0&&(i.enableVertexAttribArray(x),F[x]=1),W[x]!==C&&(i.vertexAttribDivisor(x,C),W[x]=C)}function b(){let x=r.newAttributes,C=r.enabledAttributes;for(let V=0,F=C.length;V<F;V++)C[V]!==x[V]&&(i.disableVertexAttribArray(V),C[V]=0)}function E(x,C,V,F,W,j,k){k===!0?i.vertexAttribIPointer(x,C,V,W,j):i.vertexAttribPointer(x,C,V,F,W,j)}function v(x,C,V,F){_();let W=F.attributes,j=V.getAttributes(),k=C.defaultAttributeValues;for(let K in j){let H=j[K];if(H.location>=0){let se=W[K];if(se===void 0&&(K==="instanceMatrix"&&x.instanceMatrix&&(se=x.instanceMatrix),K==="instanceColor"&&x.instanceColor&&(se=x.instanceColor)),se!==void 0){let ae=se.normalized,be=se.itemSize,Le=e.get(se);if(Le===void 0)continue;let $e=Le.buffer,q=Le.type,ne=Le.bytesPerElement,_e=q===i.INT||q===i.UNSIGNED_INT||se.gpuType===bc;if(se.isInterleavedBufferAttribute){let J=se.data,ue=J.stride,ye=se.offset;if(J.isInstancedInterleavedBuffer){for(let xe=0;xe<H.locationSize;xe++)f(H.location+xe,J.meshPerAttribute);x.isInstancedMesh!==!0&&F._maxInstanceCount===void 0&&(F._maxInstanceCount=J.meshPerAttribute*J.count)}else for(let xe=0;xe<H.locationSize;xe++)m(H.location+xe);i.bindBuffer(i.ARRAY_BUFFER,$e);for(let xe=0;xe<H.locationSize;xe++)E(H.location+xe,be/H.locationSize,q,ae,ue*ne,(ye+be/H.locationSize*xe)*ne,_e)}else{if(se.isInstancedBufferAttribute){for(let J=0;J<H.locationSize;J++)f(H.location+J,se.meshPerAttribute);x.isInstancedMesh!==!0&&F._maxInstanceCount===void 0&&(F._maxInstanceCount=se.meshPerAttribute*se.count)}else for(let J=0;J<H.locationSize;J++)m(H.location+J);i.bindBuffer(i.ARRAY_BUFFER,$e);for(let J=0;J<H.locationSize;J++)E(H.location+J,be/H.locationSize,q,ae,be*ne,be/H.locationSize*J*ne,_e)}}else if(k!==void 0){let ae=k[K];if(ae!==void 0)switch(ae.length){case 2:i.vertexAttrib2fv(H.location,ae);break;case 3:i.vertexAttrib3fv(H.location,ae);break;case 4:i.vertexAttrib4fv(H.location,ae);break;default:i.vertexAttrib1fv(H.location,ae)}}}}b()}function U(){P();for(let x in n){let C=n[x];for(let V in C){let F=C[V];for(let W in F)h(F[W].object),delete F[W];delete C[V]}delete n[x]}}function w(x){if(n[x.id]===void 0)return;let C=n[x.id];for(let V in C){let F=C[V];for(let W in F)h(F[W].object),delete F[W];delete C[V]}delete n[x.id]}function A(x){for(let C in n){let V=n[C];if(V[x.id]===void 0)continue;let F=V[x.id];for(let W in F)h(F[W].object),delete F[W];delete V[x.id]}}function P(){S(),o=!0,r!==s&&(r=s,l(r.object))}function S(){s.geometry=null,s.program=null,s.wireframe=!1}return{setup:a,reset:P,resetDefaultState:S,dispose:U,releaseStatesOfGeometry:w,releaseStatesOfProgram:A,initAttributes:_,enableAttribute:m,disableUnusedAttributes:b}}function ig(i,e,t){let n;function s(l){n=l}function r(l,h){i.drawArrays(n,l,h),t.update(h,n,1)}function o(l,h,u){u!==0&&(i.drawArraysInstanced(n,l,h,u),t.update(h,n,u))}function a(l,h,u){if(u===0)return;e.get("WEBGL_multi_draw").multiDrawArraysWEBGL(n,l,0,h,0,u);let p=0;for(let g=0;g<u;g++)p+=h[g];t.update(p,n,1)}function c(l,h,u,d){if(u===0)return;let p=e.get("WEBGL_multi_draw");if(p===null)for(let g=0;g<l.length;g++)o(l[g],h[g],d[g]);else{p.multiDrawArraysInstancedWEBGL(n,l,0,h,0,d,0,u);let g=0;for(let _=0;_<u;_++)g+=h[_]*d[_];t.update(g,n,1)}}this.setMode=s,this.render=r,this.renderInstances=o,this.renderMultiDraw=a,this.renderMultiDrawInstances=c}function sg(i,e,t,n){let s;function r(){if(s!==void 0)return s;if(e.has("EXT_texture_filter_anisotropic")===!0){let A=e.get("EXT_texture_filter_anisotropic");s=i.getParameter(A.MAX_TEXTURE_MAX_ANISOTROPY_EXT)}else s=0;return s}function o(A){return!(A!==hn&&n.convert(A)!==i.getParameter(i.IMPLEMENTATION_COLOR_READ_FORMAT))}function a(A){let P=A===Ts&&(e.has("EXT_color_buffer_half_float")||e.has("EXT_color_buffer_float"));return!(A!==Un&&n.convert(A)!==i.getParameter(i.IMPLEMENTATION_COLOR_READ_TYPE)&&A!==gn&&!P)}function c(A){if(A==="highp"){if(i.getShaderPrecisionFormat(i.VERTEX_SHADER,i.HIGH_FLOAT).precision>0&&i.getShaderPrecisionFormat(i.FRAGMENT_SHADER,i.HIGH_FLOAT).precision>0)return"highp";A="mediump"}return A==="mediump"&&i.getShaderPrecisionFormat(i.VERTEX_SHADER,i.MEDIUM_FLOAT).precision>0&&i.getShaderPrecisionFormat(i.FRAGMENT_SHADER,i.MEDIUM_FLOAT).precision>0?"mediump":"lowp"}let l=t.precision!==void 0?t.precision:"highp",h=c(l);h!==l&&(console.warn("THREE.WebGLRenderer:",l,"not supported, using",h,"instead."),l=h);let u=t.logarithmicDepthBuffer===!0,d=t.reverseDepthBuffer===!0&&e.has("EXT_clip_control"),p=i.getParameter(i.MAX_TEXTURE_IMAGE_UNITS),g=i.getParameter(i.MAX_VERTEX_TEXTURE_IMAGE_UNITS),_=i.getParameter(i.MAX_TEXTURE_SIZE),m=i.getParameter(i.MAX_CUBE_MAP_TEXTURE_SIZE),f=i.getParameter(i.MAX_VERTEX_ATTRIBS),b=i.getParameter(i.MAX_VERTEX_UNIFORM_VECTORS),E=i.getParameter(i.MAX_VARYING_VECTORS),v=i.getParameter(i.MAX_FRAGMENT_UNIFORM_VECTORS),U=g>0,w=i.getParameter(i.MAX_SAMPLES);return{isWebGL2:!0,getMaxAnisotropy:r,getMaxPrecision:c,textureFormatReadable:o,textureTypeReadable:a,precision:l,logarithmicDepthBuffer:u,reverseDepthBuffer:d,maxTextures:p,maxVertexTextures:g,maxTextureSize:_,maxCubemapSize:m,maxAttributes:f,maxVertexUniforms:b,maxVaryings:E,maxFragmentUniforms:v,vertexTextures:U,maxSamples:w}}function rg(i){let e=this,t=null,n=0,s=!1,r=!1,o=new In,a=new Fe,c={value:null,needsUpdate:!1};this.uniform=c,this.numPlanes=0,this.numIntersection=0,this.init=function(u,d){let p=u.length!==0||d||n!==0||s;return s=d,n=u.length,p},this.beginShadows=function(){r=!0,h(null)},this.endShadows=function(){r=!1},this.setGlobalState=function(u,d){t=h(u,d,0)},this.setState=function(u,d,p){let g=u.clippingPlanes,_=u.clipIntersection,m=u.clipShadows,f=i.get(u);if(!s||g===null||g.length===0||r&&!m)r?h(null):l();else{let b=r?0:n,E=b*4,v=f.clippingState||null;c.value=v,v=h(g,d,E,p);for(let U=0;U!==E;++U)v[U]=t[U];f.clippingState=v,this.numIntersection=_?this.numPlanes:0,this.numPlanes+=b}};function l(){c.value!==t&&(c.value=t,c.needsUpdate=n>0),e.numPlanes=n,e.numIntersection=0}function h(u,d,p,g){let _=u!==null?u.length:0,m=null;if(_!==0){if(m=c.value,g!==!0||m===null){let f=p+_*4,b=d.matrixWorldInverse;a.getNormalMatrix(b),(m===null||m.length<f)&&(m=new Float32Array(f));for(let E=0,v=p;E!==_;++E,v+=4)o.copy(u[E]).applyMatrix4(b,a),o.normal.toArray(m,v),m[v+3]=o.constant}c.value=m,c.needsUpdate=!0}return e.numPlanes=_,e.numIntersection=0,m}}function og(i){let e=new WeakMap;function t(o,a){return a===ha?o.mapping=$i:a===ua&&(o.mapping=Zi),o}function n(o){if(o&&o.isTexture){let a=o.mapping;if(a===ha||a===ua)if(e.has(o)){let c=e.get(o).texture;return t(c,o.mapping)}else{let c=o.image;if(c&&c.height>0){let l=new qa(c.height);return l.fromEquirectangularTexture(i,o),e.set(o,l),o.addEventListener("dispose",s),t(l.texture,o.mapping)}else return null}}return o}function s(o){let a=o.target;a.removeEventListener("dispose",s);let c=e.get(a);c!==void 0&&(e.delete(a),c.dispose())}function r(){e=new WeakMap}return{get:n,dispose:r}}function ag(i){let e=[],t=[],n=[],s=i,r=i-Wi+1+xh.length;for(let o=0;o<r;o++){let a=Math.pow(2,s);t.push(a);let c=1/a;o>i-Wi?c=xh[o-i+Wi-1]:o===0&&(c=0),n.push(c);let l=1/(a-2),h=-l,u=1+l,d=[h,h,u,h,u,u,h,h,u,u,h,u],p=6,g=6,_=3,m=2,f=1,b=new Float32Array(_*g*p),E=new Float32Array(m*g*p),v=new Float32Array(f*g*p);for(let w=0;w<p;w++){let A=w%3*2/3-1,P=w>2?0:-1,S=[A,P,0,A+2/3,P,0,A+2/3,P+1,0,A,P,0,A+2/3,P+1,0,A,P+1,0];b.set(S,_*g*w),E.set(d,m*g*w);let x=[w,w,w,w,w,w];v.set(x,f*g*w)}let U=new wt;U.setAttribute("position",new $t(b,_)),U.setAttribute("uv",new $t(E,m)),U.setAttribute("faceIndex",new $t(v,f)),e.push(U),s>Wi&&s--}return{lodPlanes:e,sizeLods:t,sigmas:n}}function Sh(i,e,t){let n=new Nn(i,e,t);return n.texture.mapping=Zr,n.texture.name="PMREM.cubeUv",n.scissorTest=!0,n}function hr(i,e,t,n,s){i.viewport.set(e,t,n,s),i.scissor.set(e,t,n,s)}function cg(i,e,t){let n=new Float32Array(di),s=new R(0,1,0);return new Ht({name:"SphericalGaussianBlur",defines:{n:di,CUBEUV_TEXEL_WIDTH:1/e,CUBEUV_TEXEL_HEIGHT:1/t,CUBEUV_MAX_MIP:`${i}.0`},uniforms:{envMap:{value:null},samples:{value:1},weights:{value:n},latitudinal:{value:!1},dTheta:{value:0},mipInt:{value:0},poleAxis:{value:s}},vertexShader:Pc(),fragmentShader:`
 
 			precision mediump float;
